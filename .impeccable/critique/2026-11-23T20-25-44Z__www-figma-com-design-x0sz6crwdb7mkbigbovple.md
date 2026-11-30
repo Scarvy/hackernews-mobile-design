@@ -10,7 +10,7 @@ timestamp: 2026-11-23T20-25-44Z
 slug: www-figma-com-design-x0sz6crwdb7mkbigbovple
 ---
 
-# Reader for Hacker News — monochrome Figma critique
+# Read for Hacker News — monochrome Figma critique
 
 Method: design review only (detector not applicable, native platform). Target: Figma X0Sz6cRwDB7mKBIGboVplE after the user's black, white, and gray direction. Reviewed phone feed, comments, Settings, app icon, iPad split view, and the Light/Dark/Gray variables. Android runtime was not part of this Figma assessment.
 

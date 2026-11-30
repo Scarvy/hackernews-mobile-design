@@ -1,6 +1,6 @@
 ---
-name: Reader for Hacker News
-description: An independent, quiet reading interface in black, white, and gray.
+name: Read for Hacker News
+description: An independent reading interface with Light, Dark, Deep Blue, and Sepia themes.
 colors:
   black-shell: '#161616'
   silver-selected: '#CCCCCC'
@@ -70,26 +70,26 @@ components:
     rounded: '{rounded.settings-section}'
 ---
 
-# Design System: Reader for Hacker News
+# Design System: Read for Hacker News
 
 ## Overview
 
 **Creative North Star: "The Quiet Reading Desk"**
 
-Reader presents Hacker News content through its own compact reading interface. The app uses a dark shell around light or dark reading surfaces, restrained silver selection, and an original story-and-comments skeleton icon. Dense rows, clear hierarchy, and native controls keep attention on stories and discussions.
+Read for Hacker News presents Hacker News content through its compact reading interface. It offers Light, Dark, Deep Blue, and Sepia reading surfaces, with an original story-and-comments skeleton mark. Dense rows, clear hierarchy, and native controls keep attention on stories and discussions.
 
-The shipped design is grounded in the [Reader Figma file](https://www.figma.com/design/X0Sz6cRwDB7mKBIGboVplE), particularly its Foundations and App Icon pages, and in `src/theme/colors.ts` and `src/theme/typography.ts`. The app icon family in `app.json` comes from the Figma story-and-comments skeleton: `icon.png`, Android foreground/background/monochrome images, and `splash-icon.png`. The mark also appears in Settings.
+The shipped design is grounded in the [Read for Hacker News Figma file](https://www.figma.com/design/X0Sz6cRwDB7mKBIGboVplE), particularly its Foundations and App Icon pages, and in `src/theme/colors.ts` and `src/theme/typography.ts`. The app icon family in `app.json` comes from the Figma story-and-comments skeleton. The native splash now uses gradient artwork on iPhone and iPad. The mark also appears in Settings.
 
 **Key Characteristics:**
 
-- Light, Dark, and Sepia reading modes; the app identity remains monochrome.
+- Light, Dark, Deep Blue, and Sepia reading modes.
 - Black navigation shell with silver selected feed tabs.
 - DM Sans for reading and controls; JetBrains Mono for compact metadata.
 - Native-feeling rows, tabs, filters, and settings sections.
 
 ## Colors
 
-The brand uses grayscale contrast rather than a hue accent. Sepia is a reader-selected content theme. Frontmatter values are the normative primitives; the native theme object supplies additional semantic aliases such as `author`, `score`, `headerText`, and `destructive` per mode.
+Light and Dark use grayscale contrast. Deep Blue and Sepia are optional reading themes. The native splash uses a gradient around the story-and-comments mark. Frontmatter values describe the original grayscale primitives; the native theme object supplies the current semantic colors per mode.
 
 ### Primary
 
@@ -102,8 +102,9 @@ The brand uses grayscale contrast rather than a hue accent. Sepia is a reader-se
 - **Light:** pale screen background, white reading surface, dark text, and hairline dividers.
 - **Dark:** near-black screen, charcoal surface, light text, and mid-gray dividers.
 - **Sepia:** parchment screen, warm reading surface, dark brown text, and sand dividers.
+- **Deep Blue:** navy screen and surfaces, pale text, and blue metadata accents.
 
-**The Independent Identity Rule.** App identity assets stay black, white, and gray. Reading modes may use their own semantic colors without borrowing Hacker News or Y Combinator branding.
+**The Independent Identity Rule.** App identity and reading themes must remain distinct from Hacker News and Y Combinator branding.
 
 **The Native Role Rule.** Read colors through `useTheme().colors` for theme-dependent UI. Static brand colors are limited to the shared `Colors` entries.
 
@@ -152,11 +153,11 @@ Each row places a tabular rank before the source favicon and domain, then a bold
 
 ### Settings section
 
-Sections use a themed surface, hairline border, 12pt corners, clipped rows, and compact section labels. Rows have 16pt horizontal and 13pt vertical padding. The theme picker offers Light, Dark, Sepia, and System. Existing stored `sepia` preferences remain Sepia.
+Sections use a themed surface, hairline border, 12pt corners, clipped rows, and compact section labels. Rows have 16pt horizontal and 13pt vertical padding. The theme picker offers Light, Dark, Deep Blue, Sepia, and System. Existing stored `sepia` preferences remain Sepia.
 
 ### Story actions sheet
 
-Long pressing a story opens an Expo native bottom sheet with the same grabber, header, close control, and grouped row treatment as the theme picker. Its rows show icons and only the actions available for that story: Share, Bookmark or Remove Bookmark, Mark as Unread when read, and Upvote or Unvote when signed in. The browser menu uses the same sheet with Open Story and Open in Browser where applicable. The sheet uses the active Light, Dark, or Sepia palette; removal labels use the theme's destructive color. An action runs after the native sheet closes so system share and browser presentations do not collide with it.
+Long pressing a story opens an Expo native bottom sheet with the same grabber, header, close control, and grouped row treatment as the theme picker. Its rows show icons and only the actions available for that story: Share, Bookmark or Remove Bookmark, Mark as Unread when read, and Upvote or Unvote when signed in. The browser menu uses the same sheet with Open Story and Open in Browser where applicable. The sheet uses the active reading palette; removal labels use the theme's destructive color. An action runs after the native sheet closes so system share and browser presentations do not collide with it.
 
 ### Search field
 
@@ -172,10 +173,10 @@ The iPhone and Duo native tab bar uses the iOS system's Liquid Glass surface and
 
 - **Do** use the per-mode semantic palette when rendering screen, surface, border, text, and metadata colors.
 - **Do** keep content dense enough for scanning while preserving title and metadata hierarchy.
-- **Do** use the story-and-comments skeleton asset family for Reader identity.
+- **Do** use the story-and-comments skeleton asset family for Read for Hacker News identity.
 
 ### Don't:
 
-- **Don't** introduce a hue accent or official Hacker News / Y Combinator visual cues into Reader's identity.
+- **Don't** introduce official Hacker News / Y Combinator visual cues into Read for Hacker News identity.
 - **Don't** lift ordinary reading rows; use borders and tonal separation.
 - **Don't** treat the Figma notification icon reference as a shipped asset; `app.json` does not configure one.

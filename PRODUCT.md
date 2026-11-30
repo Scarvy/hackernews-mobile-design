@@ -27,12 +27,12 @@ The app runs on iPhone, iPad, and Android. Readers browse feeds and comments, se
 
 ## Brand Commitments
 
-- The visible app name is “Reader for Hacker News”; “Reader” is the independent brand name.
+- The visible app name and independent brand name are “Read for Hacker News.”
 - The app must have its own name, logo, and color scheme and must not appear to be an official Hacker News or Y Combinator product.
 - A factual descriptor such as “for Hacker News” is acceptable in the app name.
 - Do not use the Y Combinator name or Y logo, an orange HN logo or HN in an orange square, Y Combinator orange or similar shades, or other official-looking identity cues.
 - The user identified HACK's distinct logo and colors as an example of appropriate separation, not as assets to copy.
-- The user selected a black, white, and gray palette inspired by the old LA Kings visual style. Reader uses an original story-and-comments loading skeleton as its icon and does not use the team's logo or lettering.
+- The original black, white, and gray palette remains in the Light and Dark themes. Deep Blue is an optional reading theme, and the native launch artwork uses a multicolor gradient behind the original story-and-comments mark. The app does not use the team's logo or lettering.
 
 ## Evidence on Hand
 

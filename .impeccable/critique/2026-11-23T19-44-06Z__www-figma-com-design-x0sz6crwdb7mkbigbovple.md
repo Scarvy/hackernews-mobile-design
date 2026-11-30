@@ -1,5 +1,5 @@
 ---
-target: Reader for Hacker News Figma redesign
+target: Read for Hacker News Figma redesign
 total_score: 28
 max_score: 40
 na_heuristics:
@@ -10,7 +10,7 @@ timestamp: 2026-11-23T19-44-06Z
 slug: www-figma-com-design-x0sz6crwdb7mkbigbovple
 ---
 
-# Reader for Hacker News — native Figma design critique
+# Read for Hacker News — native Figma design critique
 
 Method: design review only (detector not applicable, native platform). Target: existing Figma file X0Sz6cRwDB7mKBIGboVplE, primary phone feed, comments, settings, iPad split view, reusable components, and icon.
 

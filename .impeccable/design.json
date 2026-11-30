@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-11-23T20:27:37Z",
-  "title": "Design System: Reader for Hacker News",
+  "title": "Design System: Read for Hacker News",
   "extensions": {
     "colorMeta": {
       "black-shell": { "role": "primary", "displayName": "Black Shell", "canonical": "#161616" },
@@ -63,7 +63,7 @@
       "kind": "card",
       "refersTo": "story-row",
       "description": "Dense reading row with rank, domain, title, and metadata.",
-      "html": "<article class=\"ds-story\"><span class=\"ds-rank\">1</span><div><div class=\"ds-domain\">example.com</div><div class=\"ds-title\">A story title for Reader</div><div class=\"ds-meta\">@author · 42 points · 2h ago</div></div></article>",
+      "html": "<article class=\"ds-story\"><span class=\"ds-rank\">1</span><div><div class=\"ds-domain\">example.com</div><div class=\"ds-title\">A story title for Read for Hacker News</div><div class=\"ds-meta\">@author · 42 points · 2h ago</div></div></article>",
       "css": ".ds-story{display:flex;gap:8px;background:#fff;color:#171717;padding:10px 16px;border-bottom:1px solid #dbdbdb;font-family:'DM Sans',sans-serif}.ds-rank{width:28px;flex:none;color:#767676;font-size:13px;font-weight:700}.ds-domain,.ds-meta{color:#5a5a5a;font-size:13px;line-height:18px}.ds-title{font-size:16px;line-height:22px;font-weight:700;margin:8px 0}.ds-rank,.ds-domain,.ds-meta{font-family:'JetBrains Mono',monospace}.ds-story:focus-within{outline:2px solid #393939;outline-offset:-2px}"
     },
     {
@@ -84,9 +84,9 @@
   ],
   "narrative": {
     "northStar": "The Quiet Reading Desk",
-    "overview": "Reader presents Hacker News content through its own compact reading interface. The app uses a dark shell around light or dark reading surfaces, restrained silver selection, and an original story-and-comments skeleton icon. Dense rows, clear hierarchy, and native controls keep attention on stories and discussions.",
+    "overview": "Read for Hacker News presents Hacker News content through its compact reading interface. It offers Light, Dark, Deep Blue, and Sepia reading surfaces with an original story-and-comments skeleton mark. Dense rows, clear hierarchy, and native controls keep attention on stories and discussions.",
     "keyCharacteristics": [
-      "Light, Dark, and Sepia reading modes with a monochrome app identity.",
+      "Light, Dark, Deep Blue, and Sepia reading modes with gradient native splash artwork.",
       "Black navigation shell with silver selected feed tabs.",
       "DM Sans for reading and controls; JetBrains Mono for compact metadata.",
       "Native-feeling rows, tabs, filters, and settings sections."
@@ -94,7 +94,7 @@
     "rules": [
       {
         "name": "The Independent Identity Rule",
-        "body": "App identity assets stay black, white, and gray. Reading modes use semantic colors without borrowing Hacker News or Y Combinator branding.",
+        "body": "App identity and reading themes remain distinct from Hacker News and Y Combinator branding.",
         "section": "colors"
       },
       {
@@ -111,10 +111,10 @@
     "dos": [
       "Do use the per-mode semantic palette when rendering screen, surface, border, text, and metadata colors.",
       "Do keep content dense enough for scanning while preserving title and metadata hierarchy.",
-      "Do use the story-and-comments skeleton asset family for Reader identity."
+      "Do use the story-and-comments skeleton asset family for Read for Hacker News identity."
     ],
     "donts": [
-      "Don't introduce a hue accent or official Hacker News / Y Combinator visual cues into Reader's identity.",
+      "Don't introduce official Hacker News / Y Combinator visual cues into Read for Hacker News identity.",
       "Don't lift ordinary reading rows; use borders and tonal separation.",
       "Don't treat the Figma notification icon reference as a shipped asset; `app.json` does not configure one."
     ]
