@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T20:27:37Z",
+  "title": "Design System: Reader for Hacker News",
+  "extensions": {
+    "colorMeta": {
+      "black-shell": { "role": "primary", "displayName": "Black Shell", "canonical": "#161616" },
+      "silver-selected": {
+        "role": "primary",
+        "displayName": "Silver Selection",
+        "canonical": "#CCCCCC"
+      },
+      "charcoal-action": {
+        "role": "primary",
+        "displayName": "Charcoal Action",
+        "canonical": "#393939"
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Story Title",
+        "purpose": "Two-line story rows and navigation titles."
+      },
+      "meta": {
+        "displayName": "Metadata",
+        "purpose": "Domain, author, score, time, and section labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-filter-ios",
+        "value": "0 2px 8px rgba(0,0,0,0.15)",
+        "purpose": "Read filter only; Android uses elevation 4."
+      }
+    ],
+    "motion": [
+      {
+        "name": "bookmark-ribbon",
+        "value": "Animated.spring, tension 80, friction 6, translateY -22 to 0",
+        "purpose": "Reveal bookmark state on a story row."
+      }
+    ],
+    "breakpoints": [{ "name": "tablet-split", "value": "768pt" }]
+  },
+  "components": [
+    {
+      "name": "Selected Feed Tab",
+      "kind": "nav",
+      "refersTo": "feed-tab-selected",
+      "description": "Silver selection in the dark five-feed selector.",
+      "html": "<button class=\"ds-feed-tab\">Top</button>",
+      "css": ".ds-feed-tab{background:#ccc;color:#161616;border:0;border-radius:6px;padding:6px 16px;font:700 16px/22px 'DM Sans',sans-serif;cursor:pointer}.ds-feed-tab:focus-visible{outline:2px solid #fff;outline-offset:2px}.ds-feed-tab:active{opacity:.7}"
+    },
+    {
+      "name": "Read Filter",
+      "kind": "chip",
+      "description": "Floating segmented read-state control.",
+      "html": "<div class=\"ds-filter\"><button class=\"ds-filter-option ds-filter-active\">All</button><button class=\"ds-filter-option\">Unread</button><button class=\"ds-filter-option\">Read</button></div>",
+      "css": ".ds-filter{display:inline-flex;gap:0;padding:3px;border-radius:20px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}.ds-filter-option{border:0;border-radius:17px;background:transparent;color:#5a5a5a;padding:7px 16px;font:700 13px/18px 'DM Sans',sans-serif;letter-spacing:.5px;cursor:pointer}.ds-filter-active{background:#393939;color:#fff}.ds-filter-option:focus-visible{outline:2px solid #393939;outline-offset:2px}.ds-filter-option:active{opacity:.7}"
+    },
+    {
+      "name": "Story Row",
+      "kind": "card",
+      "refersTo": "story-row",
+      "description": "Dense reading row with rank, domain, title, and metadata.",
+      "html": "<article class=\"ds-story\"><span class=\"ds-rank\">1</span><div><div class=\"ds-domain\">example.com</div><div class=\"ds-title\">A story title for Reader</div><div class=\"ds-meta\">@author · 42 points · 2h ago</div></div></article>",
+      "css": ".ds-story{display:flex;gap:8px;background:#fff;color:#171717;padding:10px 16px;border-bottom:1px solid #dbdbdb;font-family:'DM Sans',sans-serif}.ds-rank{width:28px;flex:none;color:#767676;font-size:13px;font-weight:700}.ds-domain,.ds-meta{color:#5a5a5a;font-size:13px;line-height:18px}.ds-title{font-size:16px;line-height:22px;font-weight:700;margin:8px 0}.ds-rank,.ds-domain,.ds-meta{font-family:'JetBrains Mono',monospace}.ds-story:focus-within{outline:2px solid #393939;outline-offset:-2px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "description": "Themed search field with compact inset and secondary placeholder.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Search Hacker News…\" />",
+      "css": ".ds-search{background:#fff;color:#171717;border:1px solid #dbdbdb;border-radius:10px;padding:9px 12px;font:400 16px/22px 'DM Sans',sans-serif;width:280px}.ds-search::placeholder{color:#767676}.ds-search:focus-visible{outline:2px solid #393939;outline-offset:2px}"
+    },
+    {
+      "name": "Settings Section",
+      "kind": "card",
+      "refersTo": "settings-section",
+      "description": "Clipped group of native settings rows.",
+      "html": "<section class=\"ds-settings\"><div class=\"ds-settings-heading\">PREFERENCES</div><div class=\"ds-settings-row\">Theme <span>System</span></div></section>",
+      "css": ".ds-settings{background:#fff;border:1px solid #dbdbdb;border-radius:12px;overflow:hidden;font-family:'DM Sans',sans-serif;color:#171717}.ds-settings-heading{color:#5a5a5a;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.5px;padding:12px 16px 6px}.ds-settings-row{display:flex;justify-content:space-between;padding:13px 16px;border-bottom:1px solid #dbdbdb;font-size:16px;line-height:22px}.ds-settings-heading,.ds-settings-row span{font-family:'JetBrains Mono',monospace}.ds-settings-row:last-child{border-bottom:0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Reading Desk",
+    "overview": "Reader presents Hacker News content through its own compact reading interface. The app uses a dark shell around light or dark reading surfaces, restrained silver selection, and an original story-and-comments skeleton icon. Dense rows, clear hierarchy, and native controls keep attention on stories and discussions.",
+    "keyCharacteristics": [
+      "Light, Dark, and Sepia reading modes with a monochrome app identity.",
+      "Black navigation shell with silver selected feed tabs.",
+      "DM Sans for reading and controls; JetBrains Mono for compact metadata.",
+      "Native-feeling rows, tabs, filters, and settings sections."
+    ],
+    "rules": [
+      {
+        "name": "The Independent Identity Rule",
+        "body": "App identity assets stay black, white, and gray. Reading modes use semantic colors without borrowing Hacker News or Y Combinator branding.",
+        "section": "colors"
+      },
+      {
+        "name": "The Native Role Rule",
+        "body": "Read colors through `useTheme().colors` for theme-dependent UI. Static brand colors are limited to the shared `Colors` entries.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reading Hierarchy Rule",
+        "body": "Use weight and gray value to separate title from metadata. The Feed caps titles at two lines for scanning; Search rows grow to show complete titles.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use the per-mode semantic palette when rendering screen, surface, border, text, and metadata colors.",
+      "Do keep content dense enough for scanning while preserving title and metadata hierarchy.",
+      "Do use the story-and-comments skeleton asset family for Reader identity."
+    ],
+    "donts": [
+      "Don't introduce a hue accent or official Hacker News / Y Combinator visual cues into Reader's identity.",
+      "Don't lift ordinary reading rows; use borders and tonal separation.",
+      "Don't treat the Figma notification icon reference as a shipped asset; `app.json` does not configure one."
+    ]
+  }
+}
